@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pathlib_mate للغة APL
 
 مكتبة pathlib_mate للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pathlib_mate`.
